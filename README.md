@@ -185,7 +185,7 @@ Antras paleidimas:  @L#w;F35nW`fVERts0QuWxMyHeNXtsH:A8!y!,99jYl~2\_pH?HWA{lM/tWL
 
 
 
-!\[Efficiency Graph](./images/output.png)
+![Efficiency Graph](./images/output.png)
 
 
 
